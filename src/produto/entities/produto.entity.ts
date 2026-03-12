@@ -15,9 +15,7 @@ export class Produto {//Define a classe de entidade Produto, que representa a ta
     @Column({ length: 100, nullable: false })//Criando a coluna no banco de dados / CREATE TABLE titulo VARCHAR(100) NOT NULL
     titulo: string;
 
-    @Transform(({ value }) =>
-        typeof value === 'string' ? value.trim() : value
-    )
+   
     @IsNumber({ maxDecimalPlaces: 2 })
     @IsNotEmpty()
     @IsPositive()
